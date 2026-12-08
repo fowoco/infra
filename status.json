@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-08T11:23:44Z",
+  "checked_at": "2026-12-08T22:34:02Z",
   "client": {
     "http_status": 0,
     "latency_ms": 0
   },
   "server": {
     "http_status": 0,
-    "latency_ms": 550,
+    "latency_ms": 667,
     "health": {}
   },
   "pods": []
